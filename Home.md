@@ -1,6 +1,6 @@
 # Dxcufgb's Reminders
 
-Keeps legendary actions, villain actions, lair actions and legendary resistances in the GM's chat at the right moments. Cards list each option with its cost and the points remaining. Expand **Use an Action** for native dnd5e **Use** buttons that spend legendary points through the system pipeline.
+Keeps legendary actions, villain actions, lair actions, legendary resistances and when-hit traits (such as Heated Body, on a melee hit) in the GM's chat at the right moments. Cards list each option with its cost and the points remaining. Expand **Use an Action** for native dnd5e **Use** buttons that spend legendary points through the system pipeline.
 
 | | |
 | --- | --- |
@@ -11,8 +11,8 @@ Keeps legendary actions, villain actions, lair actions and legendary resistances
 ## Start here
 
 1. [Installation](Installation): install from the manifest URL.
-2. [Reminder Cards](Reminder-Cards): the legendary, villain, lair and legendary resistance cards the GM gets in combat.
-3. [The Reminder List](The-Reminder-List): what counts as a legendary, villain or lair action, and how to add, remove and override actions.
+2. [Reminder Cards](Reminder-Cards): the legendary, villain, lair, legendary resistance and when-hit cards the GM gets in combat.
+3. [The Reminder List](The-Reminder-List): what counts as a legendary, villain or lair action or a when-hit trait, and how to add, remove and override actions.
 4. [Settings](Settings): every option.
 5. [Rules Notes](Rules-Notes): how the 2014 and 2024 rules are handled.
 
