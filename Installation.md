@@ -13,7 +13,7 @@ https://github.com/dxcufgb/FoundryVTT-reminders/releases/latest/download/module.
 
 ## First start
 
-The first time a GM opens a world, the Reminder list is copied into that world. From then on each world has its own copy. See [The Reminder List](The-Reminder-List).
+The first time a GM opens a world, the Reminder list is copied into that world. From then on each world has its own copy; actions that are new after a module update are added to it when the world starts. See [The Reminder List](The-Reminder-List).
 
 ## Next
 
