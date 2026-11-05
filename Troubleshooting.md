@@ -15,6 +15,9 @@ In dnd5e the creature's lair setting must be on (`system.resources.lair.value`);
 **No legendary resistance whisper.**
 The whisper needs the save's DC. Saves rolled from a chat card with a DC have one; a plain save from the sheet doesn't, so no whisper is posted. The whisper is posted only when a GM rolls the save, and only when the creature still has uses left.
 
+**No when-hit whisper.**
+The attacker must target the creature, so the attack roll can be checked against its AC; the card is posted only when the roll hits, and only while **When-hit reminders** is on (dnd5e only). Most when-hit traits trigger on melee hits only, and a thrown weapon counts as a ranged attack. With **Only check non-player creatures** on, player-owned creatures are skipped.
+
 **I removed an action from the list, but it is still reminded.**
 In dnd5e, items with a *Legendary Action* or *Lair Action* activation still count while *Also detect by activation type* is on. Use *Never remind* (on the item sheet, or *only this creature* / *all creatures* on the card), or turn that setting off. See [The Reminder List](The-Reminder-List#adding-removing-and-overriding).
 
