@@ -1,6 +1,6 @@
 # Reminder cards
 
-The module keeps legendary actions, villain actions, lair actions and legendary resistances in the GM's chat at the right moments. Cards list each option with its cost and the points remaining.
+The module keeps legendary actions, villain actions, lair actions, legendary resistances and when-hit traits in the GM's chat at the right moments. Cards list each option with its cost and the points remaining.
 
 ## Legendary and villain action cards
 
@@ -22,6 +22,12 @@ The whisper needs the save's DC and is posted only when a GM rolls the save; see
 ## Lair actions
 
 - **Lair action cards (2014 rules)** when the turn order passes the lair's initiative count (20 by default). In dnd5e the creature's lair setting must be on (`system.resources.lair.value`); creatures without it get no lair card.
+
+## When hit
+
+- **When-hit whisper (dnd5e) when an attack roll hits a creature with a when-hit trait or reaction**, such as *Heated Body*, *Parry* or *Rust Metal*. The card says who hit whom, with the roll and AC, and lists each trait with its effect and *on a melee hit* or *on any hit*. Most traits trigger on melee hits only; a thrown weapon counts as a ranged attack.
+- The attacker must target the creature, so the roll is checked against its AC (a natural 20 always hits, a natural 1 always misses). Untargeted attacks get no card.
+- Which traits count is set in [the Reminder list](The-Reminder-List#what-counts-as-a-legendary-villain-or-lair-action).
 
 ## Who sees the cards
 
