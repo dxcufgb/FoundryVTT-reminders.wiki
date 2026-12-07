@@ -6,6 +6,7 @@
 - [The Reminder List](The-Reminder-List)
 - [Settings](Settings)
 - [Rules Notes](Rules-Notes)
+- [Moving from Death Trigger Alerts](Moving-from-Death-Trigger-Alerts)
 
 **For module authors**
 - [API](API)
